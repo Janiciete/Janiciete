@@ -46,6 +46,8 @@ Arduino · PlatformIO · Git · Supabase · Figma
 
 ## Let's Connect
 
-[LinkedIn](https://www.linkedin.com/in/jedricaniciete)
+
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/jedricaniciete)
+[![Devpost](https://img.shields.io/badge/Devpost-003E54?style=for-the-badge&logo=devpost&logoColor=white)](https://devpost.com/jja87)
 
 *Building at the intersection of engineering, healthcare, and social impact.*
