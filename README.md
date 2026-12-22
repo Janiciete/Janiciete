@@ -39,10 +39,10 @@ Arduino · PlatformIO · Git · Supabase · Figma
 
 ## Recognition & Leadership
 
-- Congressional App Challenge Winner
-- International Science and Engineering Fair Finalist
+- Congressional App Challenge Winner '24
+- International Science and Engineering Fair Finalist '24
 - MITES Summer Scholar '24 & Machine Learning Teaching Assistant '26
-- HackDuke Health Track Runner-up & Best Use of GenAI
+- HackDuke Health Track Runner-up & Best Use of GenAI '26
 
 ## Let's Connect
 
