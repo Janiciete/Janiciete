@@ -14,7 +14,7 @@ Originally from Saipan, Northern Mariana Islands, I'm interested in leveraging e
 - Engineering & Software Development for Social Impact
 - Healthcare Equity & Technology for Underserved Communities
 
-## Technical Toolkit
+## Technical Skills
 
 **Languages**
 
@@ -44,7 +44,7 @@ Arduino · PlatformIO · Git · Supabase · Figma
 - MITES Summer Scholar '24 & Machine Learning Teaching Assistant '26
 - HackDuke Health Track Runner-up & Best Use of GenAI '26
 
-## Let's Connect
+## Connect
 
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/jedricaniciete)
