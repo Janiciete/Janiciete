@@ -1,5 +1,5 @@
 
-# Hi, I'm Jedric Aniciete 👋
+# Jedric Aniciete
 
 **Electrical & Computer Engineering @ Cornell University '29**
 
